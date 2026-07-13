@@ -1,0 +1,13 @@
+{
+  "num": 10,
+  "title": "My First AI Portfolio Builder",
+  "concept": "Project organization checklist",
+  "summary": "Checklist + summary report for projects 1-9.",
+  "kind": "portfolio",
+  "labels": [],
+  "demo_map": {},
+  "range": [
+    1,
+    9
+  ]
+}
